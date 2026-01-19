@@ -1,0 +1,1 @@
+export { default, default as VersionTag } from "./src/VersionTag.jsx";

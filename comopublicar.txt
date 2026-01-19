@@ -1,0 +1,5 @@
+npm login
+Desde la carpeta del paquete:
+
+bash
+npm publish --access public
