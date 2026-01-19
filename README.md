@@ -2,7 +2,6 @@
 
 Pequeño componente React para mostrar la versión de tu aplicación.
 
-# Publicación en 
 
 # Instalación
 

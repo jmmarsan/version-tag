@@ -1,10 +1,14 @@
 {
-  "name": "@hcltech/version-tag",
+  "name": "@jmmarsan/version-tag",
   "version": "1.0.0",
   "description": "",
   "main": "index.js",
   "type": "module",
   "peerDependencies": {
     "react": ">=17"
+  },
+  "repository": {
+    "type": "git",
+    "url": "https://github.com/jmmarsan/version-tag.git"
   }
 }
